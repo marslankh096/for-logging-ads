@@ -1,0 +1,7 @@
+Tumhari requirement ko simple words me likhta hoon:
+
+Ad load na ho → 3 sec ke baad next screen (MainActivity) chali jaye.
+
+Ad agar show ho jaye → jaise hi ad dismiss ho, next screen chali jaye.
+
+Ad agar load fail ho jaye → turant next screen chali jaye.
